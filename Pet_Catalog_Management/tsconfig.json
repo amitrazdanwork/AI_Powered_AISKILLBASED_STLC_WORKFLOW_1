@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "Node16",
+    "lib": ["ES2022", "DOM"],
+    "outDir": "./dist",
+    "rootDir": ".",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "moduleResolution": "node16",
+    "types": ["node", "@playwright/test"]
+  },
+  "include": [
+    "*/**/*",
+    "json-reporter.ts",
+    "../stlc-config.js",
+    "*.json"
+  ],
+  "exclude": ["node_modules", "dist"]
+}

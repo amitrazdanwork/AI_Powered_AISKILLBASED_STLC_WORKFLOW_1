@@ -1,0 +1,20 @@
+{
+  "userStoryId": "1214567",
+  "epicName": "Pet_Catalog_Management",
+  "storyContent": "Summary: Add a new pet to the store catalog\n\nDescription: As a Store Admin, I want to add a new pet with its name, category, photo URLs, and status, so that customers can see available pets in the store.\n\nAcceptance Criteria:\n- Given a valid JSON payload containing required fields (name, photoUrls), when a POST request is sent to /pet, then the system returns HTTP 200 (or 201) and saves the pet record.\n- Given missing required fields or malformed JSON, when the request is sent, then the system returns HTTP 405 (Invalid input).",
+  "openApiSpec": "docs/petstore.json",
+  "testType": "api",
+  "environment": {
+    "name": "LIVE-PETSTORE",
+    "baseUrl": "https://petstore.swagger.io/v2",
+    "apiKeyEnv": "API_KEY",
+    "defaultApiKey": "AMIT_APIKEY101",
+    "buildVersion": "N/A",
+    "constraints": "Live public sandbox; permissive validation; no real PII"
+  },
+  "execution": {
+    "retries": 1,
+    "workers": 4,
+    "passRateThreshold": 95
+  }
+}

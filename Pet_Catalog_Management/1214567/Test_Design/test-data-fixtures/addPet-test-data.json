@@ -1,0 +1,9 @@
+{
+  "valid": { "name": "qa.dog.<ts>", "photoUrls": ["https://example.test/qa/dog1.jpg"] },
+  "full": { "name": "qa.cat.full.<ts>", "photoUrls": ["https://example.test/qa/cat1.jpg"], "category": { "id": 1214567, "name": "cats" }, "tags": [{ "id": 1, "name": "qa" }], "status": "available" },
+  "missing_name": { "photoUrls": ["https://example.test/qa/x.jpg"] },
+  "missing_photoUrls": { "name": "qa.nophoto.<ts>" },
+  "empty_photoUrls": { "name": "qa.empty.<ts>", "photoUrls": [] },
+  "malformed_json": "{\"name\": broken",
+  "api_key": "AMIT_APIKEY101"
+}

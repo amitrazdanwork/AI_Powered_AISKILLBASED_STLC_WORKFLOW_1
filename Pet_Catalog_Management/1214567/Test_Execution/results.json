@@ -1,0 +1,222 @@
+[
+  {
+    "Test_ID": "TC-API-002",
+    "Req_ID": "REQ-02",
+    "Priority": "P0",
+    "Test_Title": "TC-API-002 @REQ-02 @P0: Add pet with all optional fields",
+    "Execution_Status": "PASS",
+    "Error_Details": "",
+    "Duration_ms": 1329,
+    "Execution_Timestamp": "2026-11-28T17:41:33.707Z"
+  },
+  {
+    "Test_ID": "TC-API-004",
+    "Req_ID": "REQ-04",
+    "Priority": "P0",
+    "Test_Title": "TC-API-004 @REQ-04 @P0: Missing required photoUrls returns 405",
+    "Execution_Status": "FAIL",
+    "Error_Details": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m405\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+    "Duration_ms": 1243,
+    "Execution_Timestamp": "2026-11-28T17:41:36.322Z"
+  },
+  {
+    "Test_ID": "TC-API-003",
+    "Req_ID": "REQ-03",
+    "Priority": "P0",
+    "Test_Title": "TC-API-003 @REQ-03 @P0: Missing required name returns 405",
+    "Execution_Status": "FAIL",
+    "Error_Details": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m405\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+    "Duration_ms": 1163,
+    "Execution_Timestamp": "2026-11-28T17:41:37.587Z"
+  },
+  {
+    "Test_ID": "TC-API-001",
+    "Req_ID": "REQ-01",
+    "Priority": "P0",
+    "Test_Title": "TC-API-001 @REQ-01 @P0: Add pet with required fields",
+    "Execution_Status": "PASS",
+    "Error_Details": "",
+    "Duration_ms": 1149,
+    "Execution_Timestamp": "2026-11-28T17:41:34.770Z"
+  },
+  {
+    "Test_ID": "TC-API-005",
+    "Req_ID": "REQ-05",
+    "Priority": "P0",
+    "Test_Title": "TC-API-005 @REQ-05 @P0: Malformed JSON returns 405",
+    "Execution_Status": "FAIL",
+    "Error_Details": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m405\u001b[39m\nReceived: \u001b[31m500\u001b[39m",
+    "Duration_ms": 1259,
+    "Execution_Timestamp": "2026-11-28T17:41:38.158Z"
+  },
+  {
+    "Test_ID": "TC-API-006",
+    "Req_ID": "REQ-06",
+    "Priority": "P1",
+    "Test_Title": "TC-API-006 @REQ-06 @P1: Response Content-Type is JSON",
+    "Execution_Status": "PASS",
+    "Error_Details": "",
+    "Duration_ms": 1117,
+    "Execution_Timestamp": "2026-11-28T17:41:35.939Z"
+  },
+  {
+    "Test_ID": "TC-API-007",
+    "Req_ID": "REQ-07",
+    "Priority": "P1",
+    "Test_Title": "TC-API-007 @REQ-07 @P1: Response echoes created pet fields",
+    "Execution_Status": "PASS",
+    "Error_Details": "",
+    "Duration_ms": 1117,
+    "Execution_Timestamp": "2026-11-28T17:41:37.096Z"
+  },
+  {
+    "Test_ID": "TC-API-009",
+    "Req_ID": "REQ-09",
+    "Priority": "P1",
+    "Test_Title": "TC-API-009 @REQ-09 @P1: Accepts status enum values",
+    "Execution_Status": "PASS",
+    "Error_Details": "",
+    "Duration_ms": 1112,
+    "Execution_Timestamp": "2026-11-28T17:41:39.002Z"
+  },
+  {
+    "Test_ID": "TC-API-008",
+    "Req_ID": "REQ-08",
+    "Priority": "P1",
+    "Test_Title": "TC-API-008 @REQ-08 @P1: Auto-generates id when omitted",
+    "Execution_Status": "PASS",
+    "Error_Details": "",
+    "Duration_ms": 1197,
+    "Execution_Timestamp": "2026-11-28T17:41:39.005Z"
+  },
+  {
+    "Test_ID": "TC-API-013",
+    "Req_ID": "REQ-13",
+    "Priority": "P1",
+    "Test_Title": "TC-API-013 @REQ-13 @P1: Invalid api_key rejected",
+    "Execution_Status": "FAIL",
+    "Error_Details": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+    "Duration_ms": 1214,
+    "Execution_Timestamp": "2026-11-28T17:41:43.257Z"
+  },
+  {
+    "Test_ID": "TC-API-012",
+    "Req_ID": "REQ-12",
+    "Priority": "P0",
+    "Test_Title": "TC-API-012 @REQ-12 @P0: Missing api_key rejected",
+    "Execution_Status": "FAIL",
+    "Error_Details": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m401\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+    "Duration_ms": 1126,
+    "Execution_Timestamp": "2026-11-28T17:41:43.797Z"
+  },
+  {
+    "Test_ID": "TC-API-010",
+    "Req_ID": "REQ-10",
+    "Priority": "P1",
+    "Test_Title": "TC-API-010 @REQ-10 @P1: Empty photoUrls rejected",
+    "Execution_Status": "FAIL",
+    "Error_Details": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m405\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+    "Duration_ms": 1130,
+    "Execution_Timestamp": "2026-11-28T17:41:44.138Z"
+  },
+  {
+    "Test_ID": "TC-API-011",
+    "Req_ID": "REQ-11",
+    "Priority": "P0",
+    "Test_Title": "TC-API-011 @REQ-11 @P0: Valid api_key accepted",
+    "Execution_Status": "PASS",
+    "Error_Details": "",
+    "Duration_ms": 1165,
+    "Execution_Timestamp": "2026-11-28T17:41:41.718Z"
+  },
+  {
+    "Test_ID": "TC-API-014",
+    "Req_ID": "REQ-14",
+    "Priority": "P2",
+    "Test_Title": "TC-API-014 @REQ-14 @P2: Special chars/unicode in name",
+    "Execution_Status": "PASS",
+    "Error_Details": "",
+    "Duration_ms": 1148,
+    "Execution_Timestamp": "2026-11-28T17:41:42.906Z"
+  },
+  {
+    "Test_ID": "TC-API-015",
+    "Req_ID": "REQ-15",
+    "Priority": "P1",
+    "Test_Title": "TC-API-015 @REQ-15 @P1: Created pet retrievable via GET",
+    "Execution_Status": "FAIL",
+    "Error_Details": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m200\u001b[39m\nReceived: \u001b[31m404\u001b[39m",
+    "Duration_ms": 1517,
+    "Execution_Timestamp": "2026-11-28T17:41:48.346Z"
+  },
+  {
+    "Test_ID": "TC-API-016",
+    "Req_ID": "REQ-16",
+    "Priority": "P2",
+    "Test_Title": "TC-API-016 @REQ-16 @P2: Large payload handled",
+    "Execution_Status": "PASS",
+    "Error_Details": "",
+    "Duration_ms": 1201,
+    "Execution_Timestamp": "2026-11-28T17:41:46.043Z"
+  },
+  {
+    "Test_ID": "TC-API-017",
+    "Req_ID": "REQ-17",
+    "Priority": "P2",
+    "Test_Title": "TC-API-017 @REQ-17 @P2: Wrong method not treated as add",
+    "Execution_Status": "PASS",
+    "Error_Details": "",
+    "Duration_ms": 1208,
+    "Execution_Timestamp": "2026-11-28T17:41:46.727Z"
+  },
+  {
+    "Test_ID": "TC-API-018",
+    "Req_ID": "REQ-18",
+    "Priority": "P2",
+    "Test_Title": "TC-API-018 @REQ-18 @P2: XML content-type handled",
+    "Execution_Status": "PASS",
+    "Error_Details": "",
+    "Duration_ms": 1213,
+    "Execution_Timestamp": "2026-11-28T17:41:47.111Z"
+  },
+  {
+    "Test_ID": "TC-API-019",
+    "Req_ID": "REQ-19",
+    "Priority": "P1",
+    "Test_Title": "TC-API-019 @REQ-19 @P1: Unique id per create",
+    "Execution_Status": "FAIL",
+    "Error_Details": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mnot\u001b[2m.\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: not \u001b[32m9223372036854268000\u001b[39m",
+    "Duration_ms": 1430,
+    "Execution_Timestamp": "2026-11-28T17:41:50.757Z"
+  },
+  {
+    "Test_ID": "TC-API-021",
+    "Req_ID": "REQ-21",
+    "Priority": "P2",
+    "Test_Title": "TC-API-021 @REQ-21 @P2: Category nested shape validated",
+    "Execution_Status": "PASS",
+    "Error_Details": "",
+    "Duration_ms": 1124,
+    "Execution_Timestamp": "2026-11-28T17:41:48.342Z"
+  },
+  {
+    "Test_ID": "TC-API-020",
+    "Req_ID": "REQ-20",
+    "Priority": "P1",
+    "Test_Title": "TC-API-020 @REQ-20 @P1: Repeated creates distinct records",
+    "Execution_Status": "FAIL",
+    "Error_Details": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m3\u001b[39m\nReceived: \u001b[31m1\u001b[39m",
+    "Duration_ms": 1736,
+    "Execution_Timestamp": "2026-11-28T17:41:51.433Z"
+  },
+  {
+    "Test_ID": "TC-API-022",
+    "Req_ID": "REQ-22",
+    "Priority": "P2",
+    "Test_Title": "TC-API-022 @REQ-22 @P2: Tags array shape validated",
+    "Execution_Status": "PASS",
+    "Error_Details": "",
+    "Duration_ms": 1089,
+    "Execution_Timestamp": "2026-11-28T17:41:49.459Z"
+  }
+]
